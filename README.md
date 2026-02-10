@@ -21,6 +21,9 @@ This project demonstrates modern front-end techniques for creating seamless anim
 - CSS3 (Flexbox, transitions, animations)
 - JavaScript (DOM manipulation)
 
+---
+For live Demo click [here](https://emanullah-muhabati.github.io/Responsive-Infinite-Carousel-Animation-/)
+
 ## Author:
 **Emanullah Muhabati**
 
